@@ -1,0 +1,2577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- Primary SEO -->
+  <title>Lumière Salon & Makeup Studio | Premium Hair & Beauty</title>
+  <meta name="description" content="Award-winning hair salon and makeup studio offering precision cuts, balayage coloring, bridal makeup, and skincare prep. Book your transformation today.">
+  <meta name="keywords" content="hair salon, makeup studio, balayage, bridal makeup, haircut, hair coloring, beauty salon, premium salon">
+  <meta name="author" content="Lumière Salon">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.lumieresalon.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="business.business">
+  <meta property="og:title" content="Lumière Salon & Makeup Studio">
+  <meta property="og:description" content="Where beauty becomes art. Premium hair and makeup services.">
+  <meta property="og:image" content="https://www.lumieresalon.com/og-image.jpg">
+  <meta property="og:url" content="https://www.lumieresalon.com">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lumière Salon & Makeup Studio">
+  <meta name="twitter:description" content="Premium hair and makeup artistry.">
+  <meta name="twitter:image" content="https://www.lumieresalon.com/og-image.jpg">
+
+  <!-- Viewport -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="theme-color" content="#0A0A0A">
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Fontshare for Satoshi -->
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+
+  <!-- Critical CSS -->
+  <style>body{background:#0A0A0A;margin:0;overflow-x:hidden;}</style>
+
+<style>
+/* ============================================
+   CSS RESET & CUSTOM PROPERTIES
+   ============================================ */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Primary */
+  --color-black:        #0A0A0A;
+  --color-off-black:    #111111;
+  --color-charcoal:     #1C1C1E;
+
+  /* Accent — Rose Gold */
+  --color-gold:         #C9A96E;
+  --color-gold-light:   #E8CFA0;
+  --color-gold-muted:   #8B6F47;
+
+  /* Neutral */
+  --color-cream:        #F5F0EA;
+  --color-warm-white:   #FDFAF6;
+  --color-mist:         #E8E2D9;
+
+  /* Text */
+  --color-text-primary:   #FDFAF6;
+  --color-text-secondary: #9A9690;
+  --color-text-dark:      #1C1C1E;
+
+  /* Glassmorphism */
+  --glass-bg:    rgba(255, 255, 255, 0.04);
+  --glass-border: rgba(201, 169, 110, 0.15);
+
+  /* Spacing */
+  --section-padding-y: clamp(5rem, 10vh, 10rem);
+  --section-padding-x: clamp(1.5rem, 5vw, 6rem);
+  --max-width:         1440px;
+  --nav-height:        80px;
+  --border-radius-sm:  4px;
+  --border-radius-md:  12px;
+  --border-radius-lg:  24px;
+  --border-radius-pill: 999px;
+
+  /* Type Scale */
+  --fs-display:  clamp(3.5rem, 10vw, 9rem);
+  --fs-h1:       clamp(2.5rem, 6vw, 5.5rem);
+  --fs-h2:       clamp(1.8rem, 4vw, 3.5rem);
+  --fs-h3:       clamp(1.2rem, 2.5vw, 2rem);
+  --fs-body:     clamp(0.9rem, 1.5vw, 1.1rem);
+  --fs-small:    0.75rem;
+  --fs-label:    0.65rem;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+  line-height: 1.75;
+  letter-spacing: 0.01em;
+  color: var(--color-text-primary);
+  background: var(--color-black);
+  overflow-x: hidden;
+  cursor: none;
+}
+
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+img { max-width: 100%; display: block; }
+
+/* ============================================
+   PAGE LOADER
+   ============================================ */
+#loader {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: var(--color-black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.loader__inner {
+  text-align: center;
+}
+.loader__name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 300;
+  font-style: italic;
+  color: var(--color-gold);
+  letter-spacing: 0.15em;
+  margin-bottom: 2rem;
+}
+.loader__bar {
+  width: 200px;
+  height: 1px;
+  background: rgba(255,255,255,0.1);
+  margin: 0 auto 1rem;
+  border-radius: 2px;
+  overflow: hidden;
+}
+.loader__fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--color-gold), var(--color-gold-light));
+  transition: width 0.1s ease;
+}
+.loader__percent {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  color: var(--color-text-secondary);
+}
+
+/* ============================================
+   CUSTOM CURSOR
+   ============================================ */
+.custom-cursor {
+  position: fixed;
+  width: 16px;
+  height: 16px;
+  background: var(--color-gold);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: difference;
+  transform: translate(-50%, -50%);
+  transition: width 0.3s, height 0.3s, background 0.3s;
+  will-change: transform;
+}
+.custom-cursor.expanded {
+  width: 60px;
+  height: 60px;
+  background: rgba(201,169,110,0.2);
+  border: 1px solid var(--color-gold);
+}
+
+/* ============================================
+   NAVIGATION
+   ============================================ */
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--nav-height);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--section-padding-x);
+  transition: background 0.4s ease, backdrop-filter 0.4s ease, border-bottom 0.4s ease;
+}
+#navbar.scrolled {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  background: rgba(10,10,10,0.7);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.nav__logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: var(--color-gold);
+  letter-spacing: 0.05em;
+}
+
+.nav__links {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+.nav__links a {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-text-primary);
+  position: relative;
+  padding: 0.25rem 0;
+}
+.nav__links a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: var(--color-gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.nav__links a:hover::after {
+  transform: scaleX(1);
+}
+
+.nav__cta {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-gold) !important;
+  border: 1px solid var(--color-gold);
+  padding: 0.65rem 1.5rem;
+  border-radius: var(--border-radius-pill);
+  background: transparent;
+  transition: all 0.35s ease;
+}
+.nav__cta:hover {
+  background: var(--color-gold);
+  color: var(--color-black) !important;
+}
+.nav__cta::after { display: none !important; }
+
+/* Hamburger */
+.nav__hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  z-index: 1001;
+  padding: 8px;
+}
+.nav__hamburger span {
+  display: block;
+  width: 28px;
+  height: 1.5px;
+  background: var(--color-text-primary);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-origin: center;
+}
+.nav__hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translateY(5.3px);
+}
+.nav__hamburger.active span:nth-child(2) {
+  opacity: 0;
+  transform: scaleX(0);
+}
+.nav__hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translateY(-5.3px);
+}
+
+/* Mobile Menu Overlay */
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: rgba(10,10,10,0.97);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.mobile-menu.active {
+  pointer-events: all;
+  opacity: 1;
+}
+.mobile-menu a {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.8rem, 5vw, 2.5rem);
+  font-weight: 300;
+  color: var(--color-text-primary);
+  opacity: 0;
+  transform: translateY(30px);
+  transition: color 0.3s ease;
+}
+.mobile-menu.active a {
+  opacity: 1;
+  transform: translateY(0);
+}
+.mobile-menu a:hover { color: var(--color-gold); }
+
+/* ============================================
+   BUTTON SYSTEM
+   ============================================ */
+.btn {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 1rem 2.5rem;
+  border-radius: var(--border-radius-pill);
+  border: 1px solid transparent;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 0; left: -100%;
+  width: 100%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+  transition: left 0.5s ease;
+}
+.btn:hover::before { left: 100%; }
+
+.btn--primary {
+  background: var(--color-gold);
+  color: var(--color-black);
+  border-color: var(--color-gold);
+}
+.btn--primary:hover {
+  background: var(--color-gold-light);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(201,169,110,0.3);
+}
+
+.btn--ghost {
+  background: transparent;
+  color: var(--color-text-primary);
+  border-color: rgba(255,255,255,0.2);
+}
+.btn--ghost:hover {
+  border-color: var(--color-gold);
+  color: var(--color-gold);
+  transform: translateY(-2px);
+}
+
+.btn--full { width: 100%; justify-content: center; }
+
+/* ============================================
+   SECTION LABEL
+   ============================================ */
+.section-label {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.section-label::before {
+  content: '';
+  display: block;
+  width: 32px;
+  height: 1px;
+  background: var(--color-gold);
+}
+
+/* ============================================
+   HERO SECTION
+   ============================================ */
+#hero {
+  position: relative;
+  height: 100svh;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--color-black);
+}
+
+#hero-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  padding: 0 var(--section-padding-x);
+  max-width: var(--max-width);
+  margin: 0 auto;
+  width: 100%;
+}
+
+.hero__label {
+  font-family: 'Satoshi', sans-serif;
+  font-size: var(--fs-label);
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: 2rem;
+  opacity: 0;
+}
+
+.hero__title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: var(--fs-display);
+  font-weight: 300;
+  line-height: 0.95;
+  color: var(--color-warm-white);
+  margin-bottom: 2.5rem;
+}
+.hero__title .line {
+  display: block;
+  overflow: hidden;
+}
+.hero__title .italic {
+  font-style: italic;
+  color: var(--color-gold);
+}
+
+.hero__sub {
+  font-family: 'Satoshi', sans-serif;
+  font-size: var(--fs-small);
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  margin-bottom: 3rem;
+}
+
+.hero__cta-group {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.hero__scroll {
+  position: absolute;
+  bottom: 3rem;
+  left: var(--section-padding-x);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+}
+.scroll-line {
+  width: 1px;
+  height: 60px;
+  background: linear-gradient(to bottom, var(--color-gold), transparent);
+  animation: scrollPulse 2s ease-in-out infinite;
+}
+@keyframes scrollPulse {
+  0%, 100% { transform: scaleY(1); opacity: 1; }
+  50% { transform: scaleY(0.5); opacity: 0.3; }
+}
+
+.hero__badge {
+  position: absolute;
+  bottom: 4rem;
+  right: var(--section-padding-x);
+  width: 120px;
+  height: 120px;
+  z-index: 2;
+  animation: rotateBadge 15s linear infinite;
+}
+@keyframes rotateBadge { to { transform: rotate(360deg); } }
+.hero__badge svg { width: 100%; height: 100%; }
+
+/* ============================================
+   ABOUT SECTION
+   ============================================ */
+#about {
+  background: var(--color-cream);
+  color: var(--color-text-dark);
+  padding: var(--section-padding-y) var(--section-padding-x);
+  position: relative;
+  overflow: hidden;
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 45% 55%;
+  gap: 4rem;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  align-items: center;
+}
+
+.about__left {
+  position: relative;
+}
+
+.about__number {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(6rem, 18vw, 16rem);
+  font-weight: 300;
+  font-style: italic;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--color-gold-muted);
+  line-height: 1;
+  opacity: 0.4;
+}
+.about__number-label {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-gold-muted);
+  margin-top: 0.5rem;
+}
+
+.about__right h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: var(--fs-h2);
+  font-weight: 300;
+  line-height: 1.15;
+  margin-bottom: 2rem;
+  color: var(--color-text-dark);
+}
+.about__right h2 em {
+  font-style: italic;
+  color: var(--color-gold-muted);
+}
+
+.about__right p {
+  color: #555;
+  margin-bottom: 1.5rem;
+  font-size: var(--fs-body);
+}
+
+.about__divider {
+  width: 60px;
+  height: 1px;
+  background: var(--color-gold-muted);
+  margin: 2.5rem 0;
+}
+
+.about__stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.about__stat-item {
+  border-top: 1px solid var(--color-mist);
+  padding-top: 1.5rem;
+}
+
+.about__stat-value {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 300;
+  color: var(--color-gold-muted);
+  line-height: 1;
+}
+
+.about__stat-label {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #888;
+  margin-top: 0.5rem;
+}
+
+/* About 3D canvas */
+#about-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 45%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.3;
+}
+
+/* ============================================
+   SERVICES SECTION
+   ============================================ */
+#services {
+  background: var(--color-off-black);
+  padding: var(--section-padding-y) 0;
+  overflow: hidden;
+}
+
+.services__header {
+  padding: 0 var(--section-padding-x);
+  max-width: var(--max-width);
+  margin: 0 auto 3rem;
+}
+.services__header h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: var(--fs-h2);
+  font-weight: 300;
+  color: var(--color-text-primary);
+}
+.services__header h2 em {
+  font-style: italic;
+  color: var(--color-gold);
+}
+
+.services__wrapper {
+  overflow: hidden;
+}
+
+.services__track {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem var(--section-padding-x);
+  will-change: transform;
+}
+
+.service-card {
+  min-width: 380px;
+  height: 520px;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: var(--border-radius-lg);
+  padding: 3rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.4s ease;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.service-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(201,169,110,0.06) 0%, transparent 60%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: 1;
+}
+.service-card:hover::before { opacity: 1; }
+.service-card:hover { transform: translateY(-8px); }
+
+.service-card__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  opacity: 0.65;
+  transition: opacity 0.5s ease, transform 0.6s ease;
+  filter: grayscale(0.5);
+}
+.service-card:hover .service-card__bg {
+  opacity: 0.9;
+  transform: scale(1.05);
+  filter: grayscale(0);
+}
+.service-card__glass {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(16,16,16,0.95) 0%, rgba(16,16,16,0.5) 60%, rgba(16,16,16,0.15) 100%);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.service-card__number {
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 5rem;
+  font-weight: 300;
+  color: var(--color-gold);
+  opacity: 0.15;
+  line-height: 1;
+}
+
+.service-card__icon {
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--border-radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  color: var(--color-gold);
+}
+.service-card__icon svg {
+  width: 22px;
+  height: 22px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.service-card__title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: var(--color-text-primary);
+  margin-bottom: 0.75rem;
+}
+
+.service-card__desc {
+  font-size: var(--fs-body);
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+}
+
+/* ============================================
+   WORKS / GALLERY
+   ============================================ */
+#works {
+  background: var(--color-off-black);
+  padding: var(--section-padding-y) 0;
+}
+
+.works__header {
+  padding: 0 var(--section-padding-x);
+  max-width: var(--max-width);
+  margin: 0 auto 3rem;
+}
+.works__header h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: var(--fs-h2);
+  font-weight: 300;
+  color: var(--color-text-primary);
+  margin-bottom: 2rem;
+}
+.works__header h2 em { font-style: italic; color: var(--color-gold); }
+
+.works__filter-tabs {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.filter-tab {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 0.5rem 1.2rem;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--border-radius-pill);
+  background: transparent;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.filter-tab:hover, .filter-tab.active {
+  border-color: var(--color-gold);
+  color: var(--color-gold);
+  background: rgba(201,169,110,0.08);
+}
+
+.works__grid {
+  columns: 3;
+  column-gap: 1.5rem;
+  padding: 0 var(--section-padding-x);
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.works__item {
+  break-inside: avoid;
+  margin-bottom: 1.5rem;
+  position: relative;
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+  cursor: pointer;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+.works__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.7s ease, filter 0.7s ease;
+  filter: grayscale(0.2);
+}
+.works__item:hover img {
+  transform: scale(1.06);
+  filter: grayscale(0);
+}
+
+.works__item__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10,10,10,0.9) 0%, transparent 50%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  display: flex;
+  align-items: flex-end;
+  padding: 1.5rem;
+}
+.works__item:hover .works__item__overlay { opacity: 1; }
+
+.works__item__info h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: var(--color-warm-white);
+  margin-bottom: 0.25rem;
+}
+.works__item__info span {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.6rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+/* ============================================
+   TESTIMONIALS
+   ============================================ */
+#testimonials {
+  background: var(--color-cream);
+  padding: var(--section-padding-y) 0;
+  overflow: hidden;
+}
+
+.testimonials__header {
+  padding: 0 var(--section-padding-x);
+  max-width: var(--max-width);
+  margin: 0 auto 3rem;
+  text-align: center;
+}
+.testimonials__header h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: var(--fs-h2);
+  font-weight: 300;
+  color: var(--color-text-dark);
+}
+.testimonials__header h2 em { font-style: italic; color: var(--color-gold-muted); }
+
+.testimonials__wrapper {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.testimonials__wrapper:hover .testimonials__track {
+  animation-play-state: paused;
+}
+
+.testimonials__track {
+  display: flex;
+  gap: 1.5rem;
+  width: max-content;
+  animation: marquee 35s linear infinite;
+}
+.testimonials__track--reverse {
+  animation-direction: reverse;
+  animation-duration: 28s;
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.testimonial-card {
+  min-width: 340px;
+  max-width: 340px;
+  background: var(--color-warm-white);
+  border: 1px solid var(--color-mist);
+  border-radius: var(--border-radius-lg);
+  padding: 2rem;
+  flex-shrink: 0;
+}
+.testimonial-card .stars {
+  color: var(--color-gold);
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+}
+.testimonial-card .quote {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+.testimonial-card .author {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.author-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-gold), var(--color-gold-muted));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-black);
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+.author-name {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-text-dark);
+}
+.author-tag {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #999;
+  margin-top: 0.15rem;
+}
+
+/* ============================================
+   FAQ SECTION
+   ============================================ */
+#faq {
+  background: var(--color-off-black);
+  padding: var(--section-padding-y) var(--section-padding-x);
+}
+
+.faq__container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+.faq__container h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: var(--fs-h2);
+  font-weight: 300;
+  color: var(--color-text-primary);
+  margin-bottom: 3rem;
+  text-align: center;
+}
+.faq__container h2 em { font-style: italic; color: var(--color-gold); }
+
+.faq-item {
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 1.5rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  color: var(--color-text-primary);
+}
+.faq-question h3 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  text-align: left;
+  flex: 1;
+  padding-right: 1rem;
+}
+.faq-question .faq-icon {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--glass-border);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-gold);
+  font-size: 1.2rem;
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+}
+.faq-item.open .faq-icon {
+  transform: rotate(45deg);
+}
+.faq-answer {
+  height: 0;
+  overflow: hidden;
+}
+.faq-answer p {
+  padding: 0 0 1.5rem;
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+/* ============================================
+   CONTACT SECTION
+   ============================================ */
+#contact {
+  background: var(--color-black);
+  padding: var(--section-padding-y) var(--section-padding-x);
+  position: relative;
+  overflow: hidden;
+}
+
+.contact__grid {
+  display: grid;
+  grid-template-columns: 45% 55%;
+  gap: 4rem;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  align-items: start;
+}
+
+.contact__left h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: var(--fs-h1);
+  font-weight: 300;
+  line-height: 1.05;
+  color: var(--color-text-primary);
+  margin-bottom: 3rem;
+}
+.contact__left h2 em { font-style: italic; color: var(--color-gold); }
+
+.contact__info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.contact__info-icon {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--glass-border);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-gold);
+  flex-shrink: 0;
+}
+.contact__info-icon svg {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.5;
+}
+.contact__info-text p {
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+}
+.contact__info-text p:first-child {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: 0.25rem;
+}
+
+.contact__social {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 2.5rem;
+}
+
+#contact-canvas {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 45%;
+  height: 60%;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+/* Form */
+.contact-form {
+  position: relative;
+  z-index: 2;
+}
+.form-group {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+  color: var(--color-text-primary);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1rem;
+  padding: 1.2rem 0 0.5rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+  border-radius: 0;
+  -webkit-appearance: none;
+}
+.form-group select {
+  cursor: pointer;
+}
+.form-group select option {
+  background: var(--color-charcoal);
+  color: var(--color-text-primary);
+}
+.form-group label {
+  position: absolute;
+  top: 1.2rem;
+  left: 0;
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  pointer-events: none;
+  transition: all 0.3s ease;
+}
+.form-group input:focus ~ label,
+.form-group input:not(:placeholder-shown) ~ label,
+.form-group textarea:focus ~ label,
+.form-group textarea:not(:placeholder-shown) ~ label,
+.form-group select:focus ~ label,
+.form-group select:valid ~ label {
+  top: 0;
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-bottom-color: var(--color-gold);
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+  background: var(--color-black);
+  border-top: 1px solid var(--glass-border);
+  padding: 5rem var(--section-padding-x) 2rem;
+}
+
+.footer__logo-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(4rem, 12vw, 10rem);
+  font-weight: 300;
+  font-style: italic;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(201,169,110,0.4);
+  text-align: center;
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+  line-height: 1;
+}
+.footer__tagline {
+  text-align: center;
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  margin-bottom: 3rem;
+}
+
+.footer__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+.footer__nav {
+  display: flex;
+  gap: 2rem;
+}
+.footer__nav a {
+  font-family: 'Satoshi', sans-serif;
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  transition: color 0.3s ease;
+}
+.footer__nav a:hover { color: var(--color-gold); }
+
+.social-links {
+  display: flex;
+  gap: 0.75rem;
+}
+.social-links a {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--glass-border);
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-secondary);
+  transition: all 0.3s ease;
+  font-size: 0.85rem;
+}
+.social-links a:hover {
+  border-color: var(--color-gold);
+  color: var(--color-gold);
+  transform: translateY(-3px);
+}
+
+.footer__legal {
+  width: 100%;
+  text-align: center;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255,255,255,0.04);
+}
+.footer__legal p {
+  font-size: 0.7rem;
+  color: rgba(255,255,255,0.25);
+}
+.footer__legal a {
+  color: rgba(255,255,255,0.35);
+  transition: color 0.3s ease;
+  margin: 0 0.5rem;
+}
+.footer__legal a:hover { color: var(--color-gold); }
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 1024px) {
+  .about__grid { grid-template-columns: 1fr; }
+  .contact__grid { grid-template-columns: 1fr; }
+  .works__grid { columns: 2; }
+  #about-canvas { display: none; }
+  .about__left { text-align: center; }
+  .about__stats { justify-items: center; }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --section-padding-x: 1.25rem;
+    --section-padding-y: 4rem;
+  }
+
+  body { cursor: auto; }
+  .custom-cursor { display: none; }
+
+  .nav__links { display: none; }
+  .nav__hamburger { display: flex; }
+
+  .services__track {
+    flex-direction: column;
+    width: 100%;
+    padding: 1rem var(--section-padding-x);
+  }
+  .service-card {
+    min-width: unset;
+    width: 100%;
+    height: auto;
+    min-height: 380px;
+  }
+
+  .works__grid { columns: 1; }
+
+  .contact__grid { grid-template-columns: 1fr; gap: 2rem; }
+  #contact-canvas { display: none; }
+
+  .footer__content { flex-direction: column; text-align: center; }
+  .footer__nav { justify-content: center; }
+  .social-links { justify-content: center; }
+}
+
+@media (max-width: 480px) {
+  .hero__title { font-size: clamp(2.8rem, 12vw, 4rem); }
+  .form-row { grid-template-columns: 1fr; }
+  .testimonials__track--reverse { display: none; }
+  .hero__badge { display: none; }
+  .about__stats { grid-template-columns: 1fr; gap: 1.5rem; }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================
+     PAGE LOADER
+     ============================================ -->
+<div id="loader">
+  <div class="loader__inner">
+    <p class="loader__name">LUMIÈRE</p>
+    <div class="loader__bar"><div class="loader__fill"></div></div>
+    <p class="loader__percent">0%</p>
+  </div>
+</div>
+
+<!-- ============================================
+     NAVIGATION
+     ============================================ -->
+<nav id="navbar">
+  <a href="#hero" class="nav__logo">Lumière</a>
+  <div class="nav__links">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#works">Works</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="nav__cta">Book Now ↗</a>
+  </div>
+  <div class="nav__hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#works">Works</a>
+  <a href="#testimonials">Testimonials</a>
+  <a href="#contact">Contact</a>
+  <a href="#contact" class="nav__cta" style="margin-top:1rem;">Book Now ↗</a>
+</div>
+
+<!-- ============================================
+     MAIN CONTENT
+     ============================================ -->
+<main>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+
+    <div class="hero__content">
+      <p class="hero__label">Est. 2019 · Premium Salon & Studio</p>
+
+      <h1 class="hero__title">
+        <span class="line">Where Beauty</span>
+        <span class="line italic">Becomes</span>
+        <span class="line">Art.</span>
+      </h1>
+
+      <p class="hero__sub">Hair · Makeup · Transformation</p>
+
+      <div class="hero__cta-group">
+        <a href="#services" class="btn btn--primary">Explore Services</a>
+        <a href="#works" class="btn btn--ghost">View Our Work ↓</a>
+      </div>
+
+      <div class="hero__scroll">
+        <span class="scroll-line"></span>
+        <span>Scroll</span>
+      </div>
+    </div>
+
+    <!-- Rotating badge -->
+    <div class="hero__badge">
+      <svg viewBox="0 0 120 120">
+        <defs>
+          <path id="circlePath" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/>
+        </defs>
+        <text fill="#C9A96E" font-size="10" font-family="Satoshi, sans-serif" letter-spacing="4" text-transform="uppercase">
+          <textPath href="#circlePath">LUMIÈRE SALON · SINCE 2019 · BEAUTY · ART ·</textPath>
+        </text>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <canvas id="about-canvas"></canvas>
+    <div class="about__grid">
+      <div class="about__left">
+        <div class="about__number">12+</div>
+        <div class="about__number-label">Years of Artistry</div>
+      </div>
+      <div class="about__right">
+        <p class="section-label">About Us</p>
+        <h2>The Art Behind <em>Every Look</em></h2>
+        <p>At Lumière, we see beauty not as a destination but as an ongoing conversation between artist and muse. Founded in 2019, our studio has become a sanctuary for those who refuse to settle for ordinary — a place where the mirror becomes a canvas, and every strand, every stroke, tells a story.</p>
+        <p>Our master stylists and makeup artists bring over a decade of collective experience from fashion weeks, editorial shoots, and celebrity studios worldwide. We blend timeless technique with modern innovation, using only the finest cruelty-free products.</p>
+        <p>Step into Lumière, and step into the light.</p>
+        <div class="about__divider"></div>
+        <div class="about__stats">
+          <div class="about__stat-item">
+            <div class="about__stat-value stat-number" data-target="12">0</div>
+            <div class="about__stat-label">Years Experience</div>
+          </div>
+          <div class="about__stat-item">
+            <div class="about__stat-value stat-number" data-target="2000">0</div>
+            <div class="about__stat-label">Happy Clients</div>
+          </div>
+          <div class="about__stat-item">
+            <div class="about__stat-value stat-number" data-target="15">0</div>
+            <div class="about__stat-label">Awards Won</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="services__header">
+      <p class="section-label">What We Do</p>
+      <h2>Crafted <em>Services</em></h2>
+    </div>
+    <div class="services__wrapper">
+      <div class="services__track">
+        <!-- Card 1 -->
+        <div class="service-card">
+          <img src="images/post-02.jpg" class="service-card__bg" alt="Hair Styling">
+          <div class="service-card__glass"></div>
+          <span class="service-card__number">01</span>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24"><path d="M6.06 10.44a2 2 0 0 0-.63 1.36V16a4 4 0 0 0 4 4h5.14a4 4 0 0 0 4-4v-4.2a2 2 0 0 0-.63-1.36l-2.11-2A6.46 6.46 0 0 0 12 7a6.46 6.46 0 0 0-3.83 1.44z"/><path d="M6 4h4"/><path d="M14 4h4"/><line x1="10" y1="4" x2="10" y2="7"/><line x1="14" y1="4" x2="14" y2="7"/></svg>
+          </div>
+          <h3 class="service-card__title">Hair Styling</h3>
+          <p class="service-card__desc">Precision cuts, blow-dry artistry, and style consultations tailored to your bone structure and lifestyle.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="service-card">
+          <img src="images/dis-hair-color-11.jpg" class="service-card__bg" alt="Hair Coloring">
+          <div class="service-card__glass"></div>
+          <span class="service-card__number">02</span>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r="2.5"/><circle cx="6" cy="12" r="2"/><circle cx="18" cy="12" r="2"/><circle cx="8" cy="18" r="2.5"/><circle cx="16" cy="18" r="2.5"/></svg>
+          </div>
+          <h3 class="service-card__title">Hair Coloring</h3>
+          <p class="service-card__desc">Balayage, ombré, full color, highlights — applied by master colorists using premium, nourishing formulas.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="service-card">
+          <img src="images/Tips-and-Trick-for-Making-Your-Wedding-Makeup-Last-All-Day.jpg" class="service-card__bg" alt="Bridal Makeup">
+          <div class="service-card__glass"></div>
+          <span class="service-card__number">03</span>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
+          </div>
+          <h3 class="service-card__title">Bridal Makeup</h3>
+          <p class="service-card__desc">Complete bridal packages including trials, day-of glam, and touch-up kits. Long-wear, photogenic finishes.</p>
+        </div>
+        <!-- Card 4 -->
+        <div class="service-card">
+          <img src="images/istockphoto-921797424-612x612-1.jpg" class="service-card__bg" alt="Skincare Prep">
+          <div class="service-card__glass"></div>
+          <span class="service-card__number">04</span>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.9C15.5 4.9 17 3.5 17 3.5s1.5 2.5 1.5 7c0 1.4-.2 2.7-.5 3.8"/><path d="M16.8 14.5c.3-.6.5-1.3.6-2"/><path d="M6.7 17.7a5 5 0 0 1 1.1-7.8"/></svg>
+          </div>
+          <h3 class="service-card__title">Skincare Prep</h3>
+          <p class="service-card__desc">Pre-event facials, brow shaping, lash lifts, and skincare consultations that prep your canvas perfectly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS / GALLERY -->
+  <section id="works">
+    <div class="works__header">
+      <p class="section-label">Our Portfolio</p>
+      <h2>The Results <em>Speak</em></h2>
+      <div class="works__filter-tabs">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="hair">Hair</button>
+        <button class="filter-tab" data-filter="color">Color</button>
+        <button class="filter-tab" data-filter="makeup">Makeup</button>
+        <button class="filter-tab" data-filter="bridal">Bridal</button>
+      </div>
+    </div>
+    <div class="works__grid">
+      <!-- Item 1 - Portrait -->
+      <div class="works__item" data-category="hair" style="aspect-ratio: 3/4;">
+        <img src="images/post-02.jpg" alt="Hair Styling">
+        <div class="works__item__overlay">
+          <div class="works__item__info">
+            <h4>Effortless Layers</h4>
+            <span>Hair Styling</span>
+          </div>
+        </div>
+      </div>
+      <!-- Item 2 - Landscape -->
+      <div class="works__item" data-category="color" style="aspect-ratio: 16/9;">
+        <img src="images/dis-hair-color-11.jpg" alt="Hair Coloring">
+        <div class="works__item__overlay">
+          <div class="works__item__info">
+            <h4>Honey Balayage</h4>
+            <span>Hair Coloring</span>
+          </div>
+        </div>
+      </div>
+      <!-- Item 3 - Square -->
+      <div class="works__item" data-category="makeup" style="aspect-ratio: 1/1;">
+        <img src="images/istockphoto-921797424-612x612-1.jpg" alt="Artistic Makeup">
+        <div class="works__item__overlay">
+          <div class="works__item__info">
+            <h4>Editorial Glam</h4>
+            <span>Makeup</span>
+          </div>
+        </div>
+      </div>
+      <!-- Item 4 - Portrait -->
+      <div class="works__item" data-category="bridal" style="aspect-ratio: 3/4;">
+        <img src="images/Tips-and-Trick-for-Making-Your-Wedding-Makeup-Last-All-Day.jpg" alt="Bridal Radiance">
+        <div class="works__item__overlay">
+          <div class="works__item__info">
+            <h4>Bridal Radiance</h4>
+            <span>Bridal</span>
+          </div>
+        </div>
+      </div>
+      <!-- Item 5 - Landscape -->
+      <div class="works__item" data-category="hair" style="aspect-ratio: 16/9;">
+        <img src="images/post-02.jpg" alt="Modern Bob">
+        <div class="works__item__overlay">
+          <div class="works__item__info">
+            <h4>Modern Bob</h4>
+            <span>Hair Styling</span>
+          </div>
+        </div>
+      </div>
+      <!-- Item 6 - Square -->
+      <div class="works__item" data-category="color" style="aspect-ratio: 1/1;">
+        <img src="images/dis-hair-color-11.jpg" alt="Vibrant Color">
+        <div class="works__item__overlay">
+          <div class="works__item__info">
+            <h4>Platinum Dreams</h4>
+            <span>Hair Coloring</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="testimonials__header">
+      <p class="section-label" style="justify-content:center;">Client Love</p>
+      <h2>Words That <em>Glow</em></h2>
+    </div>
+    <div class="testimonials__wrapper">
+      <!-- Row 1 -->
+      <div class="testimonials__track">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"The transformation was unreal. I walked out feeling like a completely different person — in the best way possible."</p>
+          <div class="author">
+            <div class="author-avatar">SM</div>
+            <div><p class="author-name">Sarah M.</p><p class="author-tag">Bridal Client</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"My balayage turned out absolutely perfect. The colorist understood exactly what I wanted — natural, sun-kissed, effortless."</p>
+          <div class="author">
+            <div class="author-avatar">AK</div>
+            <div><p class="author-name">Aisha K.</p><p class="author-tag">Color Client</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"I've been to dozens of salons. Lumière is the only one that actually listens. Every visit feels like a luxury experience."</p>
+          <div class="author">
+            <div class="author-avatar">RP</div>
+            <div><p class="author-name">Rachel P.</p><p class="author-tag">Regular Client</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"The pre-wedding facial and lash lift were incredible. My skin looked flawless on the big day — zero filters needed."</p>
+          <div class="author">
+            <div class="author-avatar">JL</div>
+            <div><p class="author-name">Jessica L.</p><p class="author-tag">Skincare Client</p></div>
+          </div>
+        </div>
+        <!-- Duplicate set for seamless loop -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"The transformation was unreal. I walked out feeling like a completely different person — in the best way possible."</p>
+          <div class="author">
+            <div class="author-avatar">SM</div>
+            <div><p class="author-name">Sarah M.</p><p class="author-tag">Bridal Client</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"My balayage turned out absolutely perfect. The colorist understood exactly what I wanted — natural, sun-kissed, effortless."</p>
+          <div class="author">
+            <div class="author-avatar">AK</div>
+            <div><p class="author-name">Aisha K.</p><p class="author-tag">Color Client</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"I've been to dozens of salons. Lumière is the only one that actually listens. Every visit feels like a luxury experience."</p>
+          <div class="author">
+            <div class="author-avatar">RP</div>
+            <div><p class="author-name">Rachel P.</p><p class="author-tag">Regular Client</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"The pre-wedding facial and lash lift were incredible. My skin looked flawless on the big day — zero filters needed."</p>
+          <div class="author">
+            <div class="author-avatar">JL</div>
+            <div><p class="author-name">Jessica L.</p><p class="author-tag">Skincare Client</p></div>
+          </div>
+        </div>
+      </div>
+      <!-- Row 2 (reverse) -->
+      <div class="testimonials__track testimonials__track--reverse">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"I was nervous about going short, but my stylist built my confidence with every snip. The pixie cut was life-changing."</p>
+          <div class="author">
+            <div class="author-avatar">MH</div>
+            <div><p class="author-name">Maya H.</p><p class="author-tag">Hair Client</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"From the moment I walked in, the ambiance felt like a five-star retreat. The attention to detail in every service is unmatched."</p>
+          <div class="author">
+            <div class="author-avatar">DV</div>
+            <div><p class="author-name">Diana V.</p><p class="author-tag">Full Package</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"My color correction took three sessions, and the team treated my hair with such care throughout the entire process. Worth every penny."</p>
+          <div class="author">
+            <div class="author-avatar">TN</div>
+            <div><p class="author-name">Tina N.</p><p class="author-tag">Color Correction</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"My bridal party of six all got styled here. Everyone looked stunning and the photos came out magazine-worthy. Truly exceptional."</p>
+          <div class="author">
+            <div class="author-avatar">KW</div>
+            <div><p class="author-name">Kate W.</p><p class="author-tag">Bridal Party</p></div>
+          </div>
+        </div>
+        <!-- Duplicate for seamless loop -->
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"I was nervous about going short, but my stylist built my confidence with every snip. The pixie cut was life-changing."</p>
+          <div class="author">
+            <div class="author-avatar">MH</div>
+            <div><p class="author-name">Maya H.</p><p class="author-tag">Hair Client</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"From the moment I walked in, the ambiance felt like a five-star retreat. The attention to detail in every service is unmatched."</p>
+          <div class="author">
+            <div class="author-avatar">DV</div>
+            <div><p class="author-name">Diana V.</p><p class="author-tag">Full Package</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"My color correction took three sessions, and the team treated my hair with such care throughout the entire process. Worth every penny."</p>
+          <div class="author">
+            <div class="author-avatar">TN</div>
+            <div><p class="author-name">Tina N.</p><p class="author-tag">Color Correction</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"My bridal party of six all got styled here. Everyone looked stunning and the photos came out magazine-worthy. Truly exceptional."</p>
+          <div class="author">
+            <div class="author-avatar">KW</div>
+            <div><p class="author-name">Kate W.</p><p class="author-tag">Bridal Party</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-label="Frequently Asked Questions">
+    <div class="faq__container" itemscope itemtype="https://schema.org/FAQPage">
+      <p class="section-label" style="justify-content:center;">FAQ</p>
+      <h2>Common <em>Questions</em></h2>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <button class="faq-question">
+          <h3 itemprop="name">How far in advance should I book a bridal appointment?</h3>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+          <p itemprop="text">We recommend booking bridal appointments at least 3–6 months in advance, especially for peak wedding season (May–October). This ensures your preferred date and stylist are available, and allows time for a trial session.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <button class="faq-question">
+          <h3 itemprop="name">What hair coloring techniques do you offer?</h3>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+          <p itemprop="text">We specialize in balayage, ombré, full-color, highlights, lowlights, color correction, and toning. All color services use premium, ammonia-free formulas to protect hair integrity.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <button class="faq-question">
+          <h3 itemprop="name">Do you offer a free consultation?</h3>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+          <p itemprop="text">Yes, we offer complimentary 15-minute consultations for all new clients and for any service involving a significant change. Book online or call us directly.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <button class="faq-question">
+          <h3 itemprop="name">What is your cancellation policy?</h3>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+          <p itemprop="text">We ask for 24-hour notice for cancellations. Late cancellations or no-shows may be subject to a 50% service fee. We understand that emergencies happen and will always do our best to accommodate.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <canvas id="contact-canvas"></canvas>
+    <div class="contact__grid">
+      <div class="contact__left" style="position:relative; z-index:2;">
+        <p class="section-label">Get In Touch</p>
+        <h2>Book Your<br><em>Appointment</em></h2>
+
+        <div class="contact__info-item">
+          <div class="contact__info-icon">
+            <svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="contact__info-text">
+            <p>Visit Us</p>
+            <p>123 Beauty Boulevard, Los Angeles, CA 90001</p>
+          </div>
+        </div>
+
+        <div class="contact__info-item">
+          <div class="contact__info-icon">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div class="contact__info-text">
+            <p>Call Us</p>
+            <p>+1 (555) 010-0100</p>
+          </div>
+        </div>
+
+        <div class="contact__info-item">
+          <div class="contact__info-icon">
+            <svg viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </div>
+          <div class="contact__info-text">
+            <p>Email</p>
+            <p>hello@lumieresalon.com</p>
+          </div>
+        </div>
+
+        <div class="contact__social social-links">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Pinterest">PI</a>
+          <a href="#" aria-label="TikTok">TK</a>
+        </div>
+      </div>
+
+      <div class="contact__right">
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder=" " required>
+            <label for="name">Full Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder=" " required>
+            <label for="email">Email Address</label>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="tel" id="phone" placeholder=" ">
+              <label for="phone">Phone (Optional)</label>
+            </div>
+            <div class="form-group">
+              <select id="service" required>
+                <option value="" disabled selected></option>
+                <option>Hair Styling</option>
+                <option>Hair Coloring</option>
+                <option>Bridal Makeup</option>
+                <option>Skincare Prep</option>
+                <option>Full Package</option>
+              </select>
+              <label for="service">Service</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <input type="date" id="date" required>
+            <label for="date">Preferred Date</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="4" placeholder=" "></textarea>
+            <label for="message">Additional Notes</label>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">
+            Book Appointment <span class="arrow">→</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer__logo-text">Lumière</div>
+  <p class="footer__tagline">Beauty as an Art Form</p>
+
+  <div class="footer__content">
+    <nav class="footer__nav">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#works">Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="social-links">
+      <a href="#" aria-label="Instagram">IG</a>
+      <a href="#" aria-label="Facebook">FB</a>
+      <a href="#" aria-label="Pinterest">PI</a>
+      <a href="#" aria-label="TikTok">TK</a>
+    </div>
+
+    <div class="footer__legal">
+      <p>© 2025 Lumière Salon & Makeup Studio. All rights reserved.
+        <a href="#">Privacy</a> · <a href="#">Terms</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<!-- Schema Markup -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Lumière Salon & Makeup Studio",
+  "description": "Premium hair salon and makeup studio offering precision cuts, coloring, bridal makeup, and skincare services.",
+  "url": "https://www.lumieresalon.com",
+  "logo": "https://www.lumieresalon.com/logo.png",
+  "image": "https://www.lumieresalon.com/studio.jpg",
+  "telephone": "+1-555-0100",
+  "email": "hello@lumieresalon.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "123 Beauty Boulevard",
+    "addressLocality": "Los Angeles",
+    "addressRegion": "CA",
+    "postalCode": "90001",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "34.0522",
+    "longitude": "-118.2437"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "09:00",
+      "closes": "19:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday"],
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ],
+  "priceRange": "$$-$$$",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Salon Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Hair Styling",
+          "description": "Precision cuts and blow-dry styling"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Hair Coloring",
+          "description": "Balayage, ombré, highlights, and full color"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Bridal Makeup",
+          "description": "Complete bridal beauty packages"
+        }
+      }
+    ]
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "287"
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Sarah M." },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
+      "reviewBody": "Absolutely stunning results. The team is incredibly talented."
+    }
+  ]
+}
+</script>
+
+<!-- Three.js r128 -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+<!-- GSAP + Plugins -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+<!-- Lenis Smooth Scroll -->
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+
+<script>
+/* ============================================
+   APP INITIALIZATION
+   ============================================ */
+(function() {
+  'use strict';
+
+  // ---- Reduced Motion Check ----
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const isMobile = window.innerWidth < 768;
+
+  // ---- GSAP Registration ----
+  gsap.registerPlugin(ScrollTrigger);
+
+  // ============================================
+  // PAGE LOADER
+  // ============================================
+  let progress = 0;
+  const loaderFill = document.querySelector('.loader__fill');
+  const loaderPercent = document.querySelector('.loader__percent');
+
+  const loadInterval = setInterval(() => {
+    progress += Math.random() * 15;
+    if (progress >= 100) {
+      progress = 100;
+      clearInterval(loadInterval);
+
+      setTimeout(() => {
+        gsap.timeline()
+          .to('.loader__inner', { opacity: 0, y: -30, duration: 0.5 })
+          .to('#loader', {
+            yPercent: -100,
+            duration: 0.8,
+            ease: 'power4.inOut',
+            onComplete: () => {
+              document.getElementById('loader').style.display = 'none';
+              initHeroAnimation();
+            }
+          });
+      }, 400);
+    }
+    loaderFill.style.width = progress + '%';
+    loaderPercent.textContent = Math.floor(progress) + '%';
+  }, 100);
+
+  // ============================================
+  // LENIS SMOOTH SCROLL
+  // ============================================
+  let lenis;
+  if (!prefersReducedMotion) {
+    lenis = new Lenis({
+      duration: 1.4,
+      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      orientation: 'vertical',
+      smoothWheel: true,
+      touchMultiplier: 2
+    });
+
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add((time) => lenis.raf(time * 1000));
+    gsap.ticker.lagSmoothing(0);
+  }
+
+  // ============================================
+  // NAVIGATION
+  // ============================================
+  const navbar = document.getElementById('navbar');
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  // Scroll detection
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 80) {
+      navbar.classList.add('scrolled');
+    } else {
+      navbar.classList.remove('scrolled');
+    }
+  });
+
+  // Hamburger toggle
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('active');
+    mobileMenu.classList.toggle('active');
+    document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+  });
+
+  // Mobile menu link clicks
+  mobileMenu.querySelectorAll('a').forEach((link, i) => {
+    link.style.transitionDelay = `${0.1 * (i + 1)}s`;
+    link.addEventListener('click', () => {
+      hamburger.classList.remove('active');
+      mobileMenu.classList.remove('active');
+      document.body.style.overflow = '';
+    });
+  });
+
+  // Smooth scroll for nav links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', (e) => {
+      e.preventDefault();
+      const target = document.querySelector(anchor.getAttribute('href'));
+      if (target) {
+        if (lenis) {
+          lenis.scrollTo(target, { offset: -80 });
+        } else {
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+    });
+  });
+
+  // ============================================
+  // THREE.JS — HERO SCENE
+  // ============================================
+  let heroScene, heroCamera, heroRenderer, heroTorus, heroParticles, heroOrbitingGems = [];
+  let heroGoldLight;
+
+  function initHeroScene() {
+    const canvas = document.getElementById('hero-canvas');
+    heroScene = new THREE.Scene();
+    heroCamera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 100);
+    heroCamera.position.set(0, 0, 5);
+
+    heroRenderer = new THREE.WebGLRenderer({
+      canvas: canvas,
+      antialias: !isMobile,
+      alpha: true
+    });
+    heroRenderer.setPixelRatio(isMobile ? 1 : Math.min(window.devicePixelRatio, 2));
+    heroRenderer.setSize(window.innerWidth, window.innerHeight);
+    heroRenderer.toneMapping = THREE.ACESFilmicToneMapping;
+    heroRenderer.toneMappingExposure = 1.2;
+
+    // Torus
+    const torusGeo = new THREE.TorusGeometry(2.5, 0.08, 16, 100);
+    const torusMat = new THREE.MeshStandardMaterial({
+      color: 0xC9A96E,
+      metalness: 0.9,
+      roughness: 0.1,
+      emissive: 0x3D2E10,
+      emissiveIntensity: 0.3
+    });
+    heroTorus = new THREE.Mesh(torusGeo, torusMat);
+    heroTorus.rotation.x = Math.PI / 3;
+    heroScene.add(heroTorus);
+
+    // Particles
+    const particleCount = isMobile ? 80 : 300;
+    const particleGeo = new THREE.BufferGeometry();
+    const positions = new Float32Array(particleCount * 3);
+    for (let i = 0; i < particleCount * 3; i++) {
+      positions[i] = (Math.random() - 0.5) * 20;
+    }
+    particleGeo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+    const particleMat = new THREE.PointsMaterial({
+      color: 0xC9A96E,
+      size: 0.02,
+      transparent: true,
+      opacity: 0.6,
+      sizeAttenuation: true
+    });
+    heroParticles = new THREE.Points(particleGeo, particleMat);
+    heroScene.add(heroParticles);
+
+    // Orbiting icosahedra
+    for (let i = 0; i < 5; i++) {
+      const geo = new THREE.IcosahedronGeometry(0.08 + Math.random() * 0.12, 0);
+      const mat = new THREE.MeshStandardMaterial({
+        color: 0xE8CFA0,
+        metalness: 1.0,
+        roughness: 0.05,
+        wireframe: i % 2 === 0
+      });
+      const mesh = new THREE.Mesh(geo, mat);
+      mesh.position.set(
+        (Math.random() - 0.5) * 8,
+        (Math.random() - 0.5) * 6,
+        (Math.random() - 0.5) * 3
+      );
+      heroScene.add(mesh);
+      heroOrbitingGems.push(mesh);
+    }
+
+    // Lighting
+    const ambient = new THREE.AmbientLight(0xffffff, 0.2);
+    heroScene.add(ambient);
+
+    heroGoldLight = new THREE.PointLight(0xC9A96E, 3, 15);
+    heroGoldLight.position.set(3, 3, 3);
+    heroScene.add(heroGoldLight);
+
+    const fillLight = new THREE.PointLight(0x8BA3CC, 1.5, 20);
+    fillLight.position.set(-4, -2, 2);
+    heroScene.add(fillLight);
+
+    const rimLight = new THREE.DirectionalLight(0xffffff, 0.4);
+    rimLight.position.set(0, 5, -5);
+    heroScene.add(rimLight);
+  }
+
+  // Mouse parallax
+  let mouseX = 0, mouseY = 0;
+  document.addEventListener('mousemove', (e) => {
+    mouseX = (e.clientX / window.innerWidth - 0.5) * 2;
+    mouseY = (e.clientY / window.innerHeight - 0.5) * 2;
+
+    if (heroScene && !isMobile) {
+      gsap.to(heroScene.rotation, {
+        y: mouseX * 0.15,
+        x: -mouseY * 0.1,
+        duration: 1.5,
+        ease: 'power2.out'
+      });
+    }
+  });
+
+  // Hero animation loop
+  function heroAnimationLoop(time) {
+    if (!heroRenderer) return;
+
+    heroTorus.rotation.z += 0.002;
+    heroTorus.rotation.y += 0.001;
+
+    heroParticles.rotation.y += 0.0003;
+    heroParticles.rotation.x += 0.0001;
+
+    heroOrbitingGems.forEach((gem, i) => {
+      gem.rotation.x += 0.005 * (i + 1);
+      gem.rotation.y += 0.003 * (i + 1);
+      gem.position.y += Math.sin(time + i) * 0.001;
+    });
+
+    heroGoldLight.intensity = 3 + Math.sin(time * 0.8) * 0.5;
+
+    heroRenderer.render(heroScene, heroCamera);
+  }
+
+  // ============================================
+  // THREE.JS — CONTACT SPHERE
+  // ============================================
+  let contactScene, contactCamera, contactRenderer, contactSphere;
+
+  function initContactScene() {
+    if (isMobile) return;
+    const canvas = document.getElementById('contact-canvas');
+    contactScene = new THREE.Scene();
+    contactCamera = new THREE.PerspectiveCamera(50, 0.8, 0.1, 100);
+    contactCamera.position.set(0, 0, 5);
+
+    contactRenderer = new THREE.WebGLRenderer({
+      canvas: canvas,
+      antialias: true,
+      alpha: true
+    });
+    const rect = canvas.parentElement.getBoundingClientRect();
+    contactRenderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    contactRenderer.setSize(rect.width * 0.45, rect.height * 0.6);
+
+    const sphereGeo = new THREE.SphereGeometry(1.5, 64, 64);
+    const sphereMat = new THREE.MeshStandardMaterial({
+      color: 0x1C1C1E,
+      metalness: 0.8,
+      roughness: 0.2
+    });
+    contactSphere = new THREE.Mesh(sphereGeo, sphereMat);
+
+    const wireGeo = new THREE.SphereGeometry(1.55, 16, 16);
+    const wireMat = new THREE.MeshBasicMaterial({
+      color: 0xC9A96E,
+      wireframe: true,
+      transparent: true,
+      opacity: 0.15
+    });
+    const wire = new THREE.Mesh(wireGeo, wireMat);
+    contactSphere.add(wire);
+    contactScene.add(contactSphere);
+
+    const light1 = new THREE.PointLight(0xC9A96E, 2, 15);
+    light1.position.set(3, 2, 3);
+    contactScene.add(light1);
+
+    const light2 = new THREE.AmbientLight(0xffffff, 0.15);
+    contactScene.add(light2);
+
+    gsap.to(contactSphere.rotation, { y: Math.PI * 2, duration: 20, repeat: -1, ease: 'none' });
+  }
+
+  function contactAnimationLoop() {
+    if (!contactRenderer) return;
+    contactRenderer.render(contactScene, contactCamera);
+  }
+
+  // ============================================
+  // INITIALIZE ALL THREE.JS + HERO ANIMATION
+  // ============================================
+  function initHeroAnimation() {
+    if (!prefersReducedMotion) {
+      initHeroScene();
+      initContactScene();
+
+      // Master animation loop
+      gsap.ticker.add((time) => {
+        heroAnimationLoop(time);
+        contactAnimationLoop();
+      });
+    }
+
+    // Hero GSAP entrance
+    const heroTL = gsap.timeline({ delay: 0.3 });
+    heroTL
+      .from('.hero__label', { opacity: 0, y: 30, duration: 1, ease: 'power3.out' })
+      .from('.hero__title .line', {
+        opacity: 0,
+        y: 80,
+        rotationX: -20,
+        stagger: 0.15,
+        duration: 1.2,
+        ease: 'power4.out'
+      }, '-=0.5')
+      .from('.hero__sub', { opacity: 0, y: 20, duration: 0.8, ease: 'power2.out' }, '-=0.4')
+      .from('.hero__cta-group', { opacity: 0, y: 20, duration: 0.8, ease: 'power2.out' }, '-=0.3')
+      .from('.hero__scroll', { opacity: 0, y: 10, duration: 0.6 }, '-=0.2')
+      .from('.hero__badge', { opacity: 0, scale: 0, duration: 1, ease: 'back.out(2)' }, '-=0.5');
+
+    // Hero scroll-out
+    if (heroCamera && !prefersReducedMotion) {
+      gsap.to(heroCamera.position, {
+        z: 8,
+        scrollTrigger: {
+          trigger: '#hero',
+          start: 'top top',
+          end: 'bottom top',
+          scrub: 2
+        }
+      });
+    }
+
+    gsap.to('.hero__content', {
+      opacity: 0,
+      y: -60,
+      scale: 0.95,
+      filter: 'blur(8px)',
+      scrollTrigger: {
+        trigger: '#hero',
+        start: 'top top',
+        end: '40% top',
+        scrub: 1.5
+      }
+    });
+
+    // Init remaining animations
+    initScrollAnimations();
+  }
+
+  // ============================================
+  // SCROLL ANIMATIONS
+  // ============================================
+  function initScrollAnimations() {
+    // Section labels
+    gsap.utils.toArray('.section-label').forEach(label => {
+      gsap.from(label, {
+        opacity: 0,
+        x: -30,
+        duration: 0.8,
+        scrollTrigger: { trigger: label, start: 'top 90%' }
+      });
+    });
+
+    // Section headings — custom text split (fallback for SplitText)
+    gsap.utils.toArray('section h2').forEach(heading => {
+      // Split into words manually
+      const text = heading.innerHTML;
+      const words = text.split(/(\s+|<[^>]+>)/g).filter(w => w.trim().length > 0);
+      heading.innerHTML = words.map(w => {
+        if (w.startsWith('<')) return w; // keep HTML tags
+        return `<span class="word-wrap" style="display:inline-block;overflow:hidden;"><span class="word-inner" style="display:inline-block;">${w}</span></span> `;
+      }).join('');
+
+      gsap.from(heading.querySelectorAll('.word-inner'), {
+        opacity: 0,
+        y: 50,
+        stagger: 0.04,
+        duration: 1,
+        ease: 'power3.out',
+        scrollTrigger: { trigger: heading, start: 'top 85%' }
+      });
+    });
+
+    // About stats counter
+    document.querySelectorAll('.stat-number').forEach(el => {
+      const target = parseInt(el.dataset.target);
+      const suffix = target >= 100 ? '+' : '+';
+      gsap.from({ val: 0 }, {
+        val: target,
+        duration: 2,
+        ease: 'power2.out',
+        onUpdate: function() {
+          const val = Math.round(this.targets()[0].val);
+          el.textContent = val.toLocaleString() + suffix;
+        },
+        scrollTrigger: { trigger: el, start: 'top 85%' }
+      });
+    });
+
+    // Services horizontal scroll (desktop only)
+    if (window.innerWidth > 768) {
+      const servicesTrack = document.querySelector('.services__track');
+      const totalScroll = servicesTrack.scrollWidth - window.innerWidth;
+
+      if (totalScroll > 0) {
+        gsap.to(servicesTrack, {
+          x: -totalScroll,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: '#services',
+            start: 'top top',
+            end: () => `+=${totalScroll}`,
+            pin: true,
+            scrub: 1.5,
+            anticipatePin: 1
+          }
+        });
+      }
+    }
+
+    // Works gallery stagger
+    gsap.from('.works__item', {
+      opacity: 0,
+      y: 60,
+      scale: 0.95,
+      stagger: 0.1,
+      duration: 0.9,
+      ease: 'power3.out',
+      scrollTrigger: {
+        trigger: '.works__grid',
+        start: 'top 80%'
+      }
+    });
+  }
+
+  // ============================================
+  // GALLERY FILTER TABS
+  // ============================================
+  const tabs = document.querySelectorAll('.filter-tab');
+  const items = document.querySelectorAll('.works__item');
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      const filter = tab.dataset.filter;
+
+      items.forEach(item => {
+        const show = filter === 'all' || item.dataset.category === filter;
+        gsap.to(item, {
+          opacity: show ? 1 : 0.2,
+          scale: show ? 1 : 0.95,
+          duration: 0.4,
+          ease: 'power2.inOut'
+        });
+      });
+    });
+  });
+
+  // ============================================
+  // FAQ ACCORDION
+  // ============================================
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.parentElement;
+      const answer = item.querySelector('.faq-answer');
+      const isOpen = item.classList.contains('open');
+
+      // Close all
+      document.querySelectorAll('.faq-item.open').forEach(openItem => {
+        openItem.classList.remove('open');
+        gsap.to(openItem.querySelector('.faq-answer'), { height: 0, duration: 0.4, ease: 'power2.inOut' });
+      });
+
+      // Open clicked (if wasn't open)
+      if (!isOpen) {
+        item.classList.add('open');
+        gsap.to(answer, { height: 'auto', duration: 0.4, ease: 'power2.inOut' });
+      }
+    });
+  });
+
+  // ============================================
+  // CONTACT FORM
+  // ============================================
+  document.getElementById('contactForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const btn = e.target.querySelector('button[type="submit"]');
+    const originalHTML = btn.innerHTML;
+    btn.textContent = 'Sending...';
+    btn.disabled = true;
+    btn.style.opacity = '0.7';
+
+    setTimeout(() => {
+      btn.textContent = '✓ Request Received';
+      btn.style.background = 'var(--color-gold)';
+      btn.style.color = 'var(--color-black)';
+      btn.style.opacity = '1';
+      e.target.reset();
+
+      setTimeout(() => {
+        btn.innerHTML = originalHTML;
+        btn.disabled = false;
+        btn.style.background = '';
+        btn.style.color = '';
+      }, 4000);
+    }, 1500);
+  });
+
+  // ============================================
+  // CUSTOM CURSOR (Desktop only)
+  // ============================================
+  if (window.innerWidth > 768 && !prefersReducedMotion) {
+    const cursor = document.createElement('div');
+    cursor.className = 'custom-cursor';
+    document.body.appendChild(cursor);
+
+    document.addEventListener('mousemove', (e) => {
+      gsap.to(cursor, { x: e.clientX, y: e.clientY, duration: 0.4, ease: 'power2.out' });
+    });
+
+    document.querySelectorAll('a, button, .works__item, .service-card, input, textarea, select').forEach(el => {
+      el.addEventListener('mouseenter', () => cursor.classList.add('expanded'));
+      el.addEventListener('mouseleave', () => cursor.classList.remove('expanded'));
+    });
+  }
+
+  // ============================================
+  // LAZY LOAD IMAGES
+  // ============================================
+  const lazyImages = document.querySelectorAll('img[data-src]');
+  if (lazyImages.length > 0) {
+    const imageObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const img = entry.target;
+          img.src = img.dataset.src;
+          img.removeAttribute('data-src');
+          imageObserver.unobserve(img);
+        }
+      });
+    }, { rootMargin: '100px' });
+    lazyImages.forEach(img => imageObserver.observe(img));
+  }
+
+  // ============================================
+  // RESIZE HANDLER
+  // ============================================
+  window.addEventListener('resize', () => {
+    if (heroRenderer && heroCamera) {
+      heroCamera.aspect = window.innerWidth / window.innerHeight;
+      heroCamera.updateProjectionMatrix();
+      heroRenderer.setSize(window.innerWidth, window.innerHeight);
+    }
+    ScrollTrigger.refresh();
+  });
+
+})();
+</script>
+</body>
+</html>

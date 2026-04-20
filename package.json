@@ -1,0 +1,11 @@
+{
+  "name": "lumiere-tests",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "npx cypress open",
+    "test:headless": "npx cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0"
+  }
+}
